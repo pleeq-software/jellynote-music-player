@@ -63,20 +63,20 @@ DJ Deckroom сводит песни вашего плейлиста Jellyfin и�
 brew install --cask alexdeplov/tap/jellynote
 ```
 
-[↓ Jellynote.zip](https://getjellynote.app/releases/Jellynote.zip) · Распакуйте архив и перенесите Jellynote.app в «Программы».
+[Jellynote.zip](https://getjellynote.app/releases/Jellynote.zip) · Распакуйте архив и перенесите Jellynote.app в «Программы».
 
 Обновления · Jellynote → Check for Updates…
 
 ### [Linux · AppImage](https://getjellynote.app/docs/install/install-linux/)
 
-**x86_64** · [↓ Jellynote-x86_64.AppImage](https://getjellynote.app/releases/Jellynote-x86_64.AppImage)
+**x86_64** · [Jellynote-x86_64.AppImage](https://getjellynote.app/releases/Jellynote-x86_64.AppImage)
 
 ```sh
 chmod +x ~/Downloads/Jellynote-x86_64.AppImage
 ~/Downloads/Jellynote-x86_64.AppImage
 ```
 
-**ARM64** · [↓ Jellynote-aarch64.AppImage](https://getjellynote.app/releases/Jellynote-aarch64.AppImage)
+**ARM64** · [Jellynote-aarch64.AppImage](https://getjellynote.app/releases/Jellynote-aarch64.AppImage)
 
 ```sh
 chmod +x ~/Downloads/Jellynote-aarch64.AppImage
@@ -85,7 +85,7 @@ chmod +x ~/Downloads/Jellynote-aarch64.AppImage
 
 ### [FreeBSD 14 / 15 · amd64](https://getjellynote.app/docs/install/install-freebsd/)
 
-[↓ Jellynote-FreeBSD-amd64.pkg](https://getjellynote.app/releases/freebsd/Jellynote-FreeBSD-amd64.pkg)
+[Jellynote-FreeBSD-amd64.pkg](https://getjellynote.app/releases/freebsd/Jellynote-FreeBSD-amd64.pkg)
 
 ```sh
 sudo pkg add ~/Downloads/Jellynote-FreeBSD-amd64.pkg
