@@ -1,0 +1,20 @@
+name: Report a bug
+description: Help reproduce a problem in Jellynote.
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Remove passwords, tokens, server addresses and personal details from logs and screenshots.
+  - type: input
+    id: environment
+    attributes:
+      label: Jellynote version, operating system and server type
+      placeholder: Jellynote version, macOS 15, Jellyfin 10.x
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce the problem?
+      description: Include the steps, what you expected and what actually happened.
+    validations:
+      required: true
