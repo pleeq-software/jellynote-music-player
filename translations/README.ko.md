@@ -1,6 +1,6 @@
 <p align="center"><img src="../assets/icon.png" width="104" alt=""></p>
 <h1 align="center">Jellynote</h1>
-<p align="center">Jellyfin과 Plex 서버를 위한 무료 음악 플레이어로, macOS, Linux, FreeBSD를 지원합니다. 탐색 막대에 곡의 구간을 표시해 후렴이나 드롭으로 바로 이동할 수 있습니다.</p>
+<p align="center">Jellyfin, Plex 또는 컴퓨터 폴더의 음악을 재생하는 무료 플레이어로, macOS, Linux, FreeBSD를 지원합니다. 탐색 막대에 곡의 구간을 표시해 후렴이나 드롭으로 바로 이동할 수 있습니다.</p>
 
 <p align="center"><a href="https://getjellynote.app/">getjellynote.app</a> · <a href="#install">설치</a> · <a href="https://getjellynote.app/docs/">문서</a> · <a href="https://getjellynote.app/blog/">블로그</a></p>
 
@@ -92,15 +92,20 @@ sudo pkg add ~/Downloads/Jellynote-FreeBSD-amd64.pkg
 jellynote
 ```
 
-## Jellyfin & Plex
+## Jellyfin, Plex 또는 폴더
 
 - [Jellyfin](https://getjellynote.app/docs/servers/jellyfin/) → 서버 주소 → 사용자 이름 및 비밀번호 → **Sign In**
 - [Plex](https://getjellynote.app/docs/servers/plex/) → **Sign in with Plex** → 브라우저에서 승인 → 서버 → 프로필
+- [Local Folder](https://getjellynote.app/docs/servers/local-folder/) → **Choose Folder…**
 
 ## 내 환경에서 작동할까요?
 
 <details>
 <summary>Jellyfin이나 Plex 플러그인이 필요한가요?</summary><p>아니요. 앱만으로 곡을 분석할 수 있습니다.</p>
+</details>
+
+<details>
+<summary>서버 없이도 사용할 수 있나요?</summary><p>네. 로그인 화면에서 <b>Local Folder</b>를 선택한 다음 음악이 있는 폴더를 고르세요. <a href="https://getjellynote.app/docs/servers/local-folder/">폴더의 음악 재생하기</a>를 참고하세요.</p>
 </details>
 
 <details>

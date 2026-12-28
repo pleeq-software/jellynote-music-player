@@ -1,6 +1,6 @@
 <p align="center"><img src="../assets/icon.png" width="104" alt=""></p>
 <h1 align="center">Jellynote</h1>
-<p align="center">Player de muzică gratuit pentru servere Jellyfin și Plex, pe macOS, Linux și FreeBSD. Marchează secțiunile pieselor pe bara de progres, ca să sari direct la refren sau la drop.</p>
+<p align="center">Player de muzică gratuit pentru Jellyfin, Plex sau un folder de pe computerul tău, pe macOS, Linux și FreeBSD. Marchează secțiunile pieselor pe bara de progres, ca să sari direct la refren sau la drop.</p>
 
 <p align="center"><a href="https://getjellynote.app/">getjellynote.app</a> · <a href="#install">Instalare</a> · <a href="https://getjellynote.app/docs/">Documentație</a> · <a href="https://getjellynote.app/blog/">Blog</a></p>
 
@@ -92,15 +92,20 @@ sudo pkg add ~/Downloads/Jellynote-FreeBSD-amd64.pkg
 jellynote
 ```
 
-## Jellyfin & Plex
+## Jellyfin, Plex sau un folder
 
 - [Jellyfin](https://getjellynote.app/docs/servers/jellyfin/) → Adresa serverului → utilizator și parolă → **Sign In**
 - [Plex](https://getjellynote.app/docs/servers/plex/) → **Sign in with Plex** → Autorizează în browser → server → profil
+- [Local Folder](https://getjellynote.app/docs/servers/local-folder/) → **Choose Folder…**
 
 ## Va merge la mine?
 
 <details>
 <summary>Am nevoie de un plugin Jellyfin sau Plex?</summary><p>Nu. Aplicația poate analiza piesele fără plugin.</p>
+</details>
+
+<details>
+<summary>Îl pot folosi fără server?</summary><p>Da. Pe ecranul de autentificare alege <b>Local Folder</b>, apoi folderul cu muzica ta. Vezi <a href="https://getjellynote.app/docs/servers/local-folder/">Redarea muzicii dintr-un folder</a>.</p>
 </details>
 
 <details>

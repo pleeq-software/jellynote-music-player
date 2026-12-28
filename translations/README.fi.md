@@ -1,6 +1,6 @@
 <p align="center"><img src="../assets/icon.png" width="104" alt=""></p>
 <h1 align="center">Jellynote</h1>
-<p align="center">Ilmainen musiikkisoitin Jellyfin- ja Plex-palvelimille macOS:lle, Linuxille ja FreeBSD:lle. Se merkitsee kappaleen osat aikajanalle, joten voit hypätä suoraan kertosäkeeseen tai droppiin.</p>
+<p align="center">Ilmainen musiikkisoitin Jellyfinille, Plexille tai tietokoneesi kansiolle, macOS:lle, Linuxille ja FreeBSD:lle. Se merkitsee kappaleen osat aikajanalle, joten voit hypätä suoraan kertosäkeeseen tai droppiin.</p>
 
 <p align="center"><a href="https://getjellynote.app/">getjellynote.app</a> · <a href="#install">Asennus</a> · <a href="https://getjellynote.app/docs/">Ohjeet</a> · <a href="https://getjellynote.app/blog/">Blogi</a></p>
 
@@ -92,15 +92,20 @@ sudo pkg add ~/Downloads/Jellynote-FreeBSD-amd64.pkg
 jellynote
 ```
 
-## Jellyfin & Plex
+## Jellyfin, Plex tai kansio
 
 - [Jellyfin](https://getjellynote.app/docs/servers/jellyfin/) → Palvelimen osoite → käyttäjätunnus ja salasana → **Sign In**
 - [Plex](https://getjellynote.app/docs/servers/plex/) → **Sign in with Plex** → Hyväksy selaimessa → palvelin → profiili
+- [Local Folder](https://getjellynote.app/docs/servers/local-folder/) → **Choose Folder…**
 
 ## Toimiiko se minulla?
 
 <details>
 <summary>Tarvitsenko Jellyfin- tai Plex-lisäosan?</summary><p>Et. Sovellus analysoi kappaleet ilman lisäosaa.</p>
+</details>
+
+<details>
+<summary>Voinko käyttää sitä ilman palvelinta?</summary><p>Kyllä. Valitse kirjautumisnäytössä <b>Local Folder</b> ja sitten kansio, jossa musiikkisi on. Katso <a href="https://getjellynote.app/docs/servers/local-folder/">Soita musiikkia kansiosta</a>.</p>
 </details>
 
 <details>

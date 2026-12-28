@@ -1,6 +1,6 @@
 <p align="center"><img src="../assets/icon.png" width="104" alt=""></p>
 <h1 align="center">Jellynote</h1>
-<p align="center">Gratis muziekspeler voor Jellyfin- en Plex-servers, voor macOS, Linux en FreeBSD. Hij markeert de delen van een nummer op de tijdbalk, zodat je meteen naar het refrein of de drop springt.</p>
+<p align="center">Gratis muziekspeler voor Jellyfin, Plex of een map op je computer, voor macOS, Linux en FreeBSD. Hij markeert de delen van een nummer op de tijdbalk, zodat je meteen naar het refrein of de drop springt.</p>
 
 <p align="center"><a href="https://getjellynote.app/">getjellynote.app</a> · <a href="#install">Installatie</a> · <a href="https://getjellynote.app/docs/">Documentatie</a> · <a href="https://getjellynote.app/blog/">Blog</a></p>
 
@@ -92,15 +92,20 @@ sudo pkg add ~/Downloads/Jellynote-FreeBSD-amd64.pkg
 jellynote
 ```
 
-## Jellyfin & Plex
+## Jellyfin, Plex of een map
 
 - [Jellyfin](https://getjellynote.app/docs/servers/jellyfin/) → Serveradres → gebruikersnaam en wachtwoord → **Sign In**
 - [Plex](https://getjellynote.app/docs/servers/plex/) → **Sign in with Plex** → Geef toestemming in de browser → server → profiel
+- [Local Folder](https://getjellynote.app/docs/servers/local-folder/) → **Choose Folder…**
 
 ## Werkt het met mijn setup?
 
 <details>
 <summary>Heb ik een Jellyfin- of Plex-plug-in nodig?</summary><p>Nee. De app analyseert nummers zonder plug-in.</p>
+</details>
+
+<details>
+<summary>Kan ik het zonder server gebruiken?</summary><p>Ja. Kies op het inlogscherm <b>Local Folder</b> en daarna de map met je muziek. Zie <a href="https://getjellynote.app/docs/servers/local-folder/">Muziek uit een map afspelen</a>.</p>
 </details>
 
 <details>

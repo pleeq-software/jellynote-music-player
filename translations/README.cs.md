@@ -1,6 +1,6 @@
 <p align="center"><img src="../assets/icon.png" width="104" alt=""></p>
 <h1 align="center">Jellynote</h1>
-<p align="center">Bezplatný hudební přehrávač pro servery Jellyfin a Plex pro macOS, Linux a FreeBSD. Označí části skladby na časové ose, takže můžeš skočit rovnou na refrén nebo drop.</p>
+<p align="center">Bezplatný hudební přehrávač pro Jellyfin, Plex nebo složku v počítači, pro macOS, Linux a FreeBSD. Označí části skladby na časové ose, takže můžeš skočit rovnou na refrén nebo drop.</p>
 
 <p align="center"><a href="https://getjellynote.app/">getjellynote.app</a> · <a href="#install">Instalace</a> · <a href="https://getjellynote.app/docs/">Dokumentace</a> · <a href="https://getjellynote.app/blog/">Blog</a></p>
 
@@ -92,15 +92,20 @@ sudo pkg add ~/Downloads/Jellynote-FreeBSD-amd64.pkg
 jellynote
 ```
 
-## Jellyfin & Plex
+## Jellyfin, Plex nebo složka
 
 - [Jellyfin](https://getjellynote.app/docs/servers/jellyfin/) → Adresa serveru → uživatelské jméno a heslo → **Sign In**
 - [Plex](https://getjellynote.app/docs/servers/plex/) → **Sign in with Plex** → Potvrďte v prohlížeči → server → profil
+- [Local Folder](https://getjellynote.app/docs/servers/local-folder/) → **Choose Folder…**
 
 ## Bude to fungovat u mě?
 
 <details>
 <summary>Potřebuju plugin pro Jellyfin nebo Plex?</summary><p>Ne. Aplikace analyzuje skladby bez pluginu.</p>
+</details>
+
+<details>
+<summary>Můžu ho používat bez serveru?</summary><p>Ano. Na přihlašovací obrazovce zvol <b>Local Folder</b> a pak složku se svou hudbou. Viz <a href="https://getjellynote.app/docs/servers/local-folder/">Přehrávání hudby ze složky</a>.</p>
 </details>
 
 <details>

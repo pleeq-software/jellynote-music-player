@@ -1,6 +1,6 @@
 <p align="center"><img src="../assets/icon.png" width="104" alt=""></p>
 <h1 align="center">Jellynote</h1>
-<p align="center">Lecteur de musique gratuit pour serveurs Jellyfin et Plex, sur macOS, Linux et FreeBSD. Il marque les sections des morceaux sur la barre de lecture pour sauter directement au refrain ou au drop.</p>
+<p align="center">Lecteur de musique gratuit pour Jellyfin, Plex ou un dossier de votre ordinateur, sur macOS, Linux et FreeBSD. Il marque les sections des morceaux sur la barre de lecture pour sauter directement au refrain ou au drop.</p>
 
 <p align="center"><a href="https://getjellynote.app/">getjellynote.app</a> · <a href="#install">Installation</a> · <a href="https://getjellynote.app/docs/">Documentation</a> · <a href="https://getjellynote.app/blog/">Blog</a></p>
 
@@ -92,15 +92,20 @@ sudo pkg add ~/Downloads/Jellynote-FreeBSD-amd64.pkg
 jellynote
 ```
 
-## Jellyfin & Plex
+## Jellyfin, Plex ou un dossier
 
 - [Jellyfin](https://getjellynote.app/docs/servers/jellyfin/) → Adresse du serveur → identifiant et mot de passe → **Sign In**
 - [Plex](https://getjellynote.app/docs/servers/plex/) → **Sign in with Plex** → Autorisez l’accès dans le navigateur → serveur → profil
+- [Local Folder](https://getjellynote.app/docs/servers/local-folder/) → **Choose Folder…**
 
 ## Est-ce que ça marchera chez moi ?
 
 <details>
 <summary>Faut-il un plugin Jellyfin ou Plex ?</summary><p>Non. L’app peut analyser les morceaux sans plugin.</p>
+</details>
+
+<details>
+<summary>Puis-je l’utiliser sans serveur ?</summary><p>Oui. Sur l’écran de connexion, choisissez <b>Local Folder</b>, puis le dossier qui contient votre musique. Voir <a href="https://getjellynote.app/docs/servers/local-folder/">Lire la musique d’un dossier</a>.</p>
 </details>
 
 <details>

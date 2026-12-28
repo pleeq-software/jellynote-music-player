@@ -1,6 +1,6 @@
 <p align="center"><img src="../assets/icon.png" width="104" alt=""></p>
 <h1 align="center">Jellynote</h1>
-<p align="center">Jellyfin ve Plex sunucuları için ücretsiz müzik çalar; macOS, Linux ve FreeBSD’de çalışır. Şarkının bölümlerini ilerleme çubuğunda işaretler, böylece doğrudan nakarata ya da drop’a atlayabilirsin.</p>
+<p align="center">Jellyfin, Plex veya bilgisayarındaki bir klasör için ücretsiz müzik çalar; macOS, Linux ve FreeBSD’de çalışır. Şarkının bölümlerini ilerleme çubuğunda işaretler, böylece doğrudan nakarata ya da drop’a atlayabilirsin.</p>
 
 <p align="center"><a href="https://getjellynote.app/">getjellynote.app</a> · <a href="#install">Kurulum</a> · <a href="https://getjellynote.app/docs/">Belgeler</a> · <a href="https://getjellynote.app/blog/">Blog</a></p>
 
@@ -92,15 +92,20 @@ sudo pkg add ~/Downloads/Jellynote-FreeBSD-amd64.pkg
 jellynote
 ```
 
-## Jellyfin & Plex
+## Jellyfin, Plex veya bir klasör
 
 - [Jellyfin](https://getjellynote.app/docs/servers/jellyfin/) → Sunucu adresi → kullanıcı adı ve parola → **Sign In**
 - [Plex](https://getjellynote.app/docs/servers/plex/) → **Sign in with Plex** → Tarayıcıda onaylayın → sunucu → profil
+- [Local Folder](https://getjellynote.app/docs/servers/local-folder/) → **Choose Folder…**
 
 ## Benim kurulumumda çalışır mı?
 
 <details>
 <summary>Jellyfin veya Plex eklentisi gerekir mi?</summary><p>Hayır. Uygulama parçaları eklenti olmadan analiz eder.</p>
+</details>
+
+<details>
+<summary>Sunucu olmadan kullanabilir miyim?</summary><p>Evet. Giriş ekranında <b>Local Folder</b> seçeneğini, ardından müziğinin bulunduğu klasörü seç. Bkz. <a href="https://getjellynote.app/docs/servers/local-folder/">Klasörden müzik çalma</a>.</p>
 </details>
 
 <details>

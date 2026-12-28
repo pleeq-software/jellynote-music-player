@@ -1,6 +1,6 @@
 <p align="center"><img src="../assets/icon.png" width="104" alt=""></p>
 <h1 align="center">Jellynote</h1>
-<p align="center">免费的 Jellyfin 和 Plex 服务器音乐播放器，支持 macOS、Linux 和 FreeBSD。它会在进度条上标出歌曲的各个段落，让你直接跳到副歌或 drop。</p>
+<p align="center">免费音乐播放器，可播放 Jellyfin、Plex 或电脑文件夹中的音乐，支持 macOS、Linux 和 FreeBSD。它会在进度条上标出歌曲的各个段落，让你直接跳到副歌或 drop。</p>
 
 <p align="center"><a href="https://getjellynote.app/">getjellynote.app</a> · <a href="#install">安装</a> · <a href="https://getjellynote.app/docs/">文档</a> · <a href="https://getjellynote.app/blog/">博客</a></p>
 
@@ -92,15 +92,20 @@ sudo pkg add ~/Downloads/Jellynote-FreeBSD-amd64.pkg
 jellynote
 ```
 
-## Jellyfin & Plex
+## Jellyfin、Plex 或文件夹
 
 - [Jellyfin](https://getjellynote.app/docs/servers/jellyfin/) → 服务器地址 → 用户名和密码 → **Sign In**
 - [Plex](https://getjellynote.app/docs/servers/plex/) → **Sign in with Plex** → 在浏览器中授权 → 服务器 → 个人资料
+- [Local Folder](https://getjellynote.app/docs/servers/local-folder/) → **Choose Folder…**
 
 ## 我的环境能用吗？
 
 <details>
 <summary>需要 Jellyfin 或 Plex 插件吗？</summary><p>不需要。应用本身就能分析曲目，无需插件。</p>
+</details>
+
+<details>
+<summary>没有服务器也能用吗？</summary><p>可以。在登录界面选择 <b>Local Folder</b>，再选择存放音乐的文件夹。参见<a href="https://getjellynote.app/docs/servers/local-folder/">播放文件夹中的音乐</a>。</p>
 </details>
 
 <details>

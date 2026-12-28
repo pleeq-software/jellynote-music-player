@@ -1,6 +1,6 @@
 <p align="center"><img src="../assets/icon.png" width="104" alt=""></p>
 <h1 align="center">Jellynote</h1>
-<p align="center">Gratis musikspelare för Jellyfin- och Plex-servrar, för macOS, Linux och FreeBSD. Den markerar låtens delar på tidslinjen så att du kan hoppa direkt till refrängen eller droppet.</p>
+<p align="center">Gratis musikspelare för Jellyfin, Plex eller en mapp på din dator, för macOS, Linux och FreeBSD. Den markerar låtens delar på tidslinjen så att du kan hoppa direkt till refrängen eller droppet.</p>
 
 <p align="center"><a href="https://getjellynote.app/">getjellynote.app</a> · <a href="#install">Installation</a> · <a href="https://getjellynote.app/docs/">Dokumentation</a> · <a href="https://getjellynote.app/blog/">Blogg</a></p>
 
@@ -92,15 +92,20 @@ sudo pkg add ~/Downloads/Jellynote-FreeBSD-amd64.pkg
 jellynote
 ```
 
-## Jellyfin & Plex
+## Jellyfin, Plex eller en mapp
 
 - [Jellyfin](https://getjellynote.app/docs/servers/jellyfin/) → Serveradress → användarnamn och lösenord → **Sign In**
 - [Plex](https://getjellynote.app/docs/servers/plex/) → **Sign in with Plex** → Godkänn i webbläsaren → server → profil
+- [Local Folder](https://getjellynote.app/docs/servers/local-folder/) → **Choose Folder…**
 
 ## Fungerar det med min setup?
 
 <details>
 <summary>Behöver jag ett Jellyfin- eller Plex-plugin?</summary><p>Nej. Appen analyserar spår utan plugin.</p>
+</details>
+
+<details>
+<summary>Kan jag använda det utan server?</summary><p>Ja. Välj <b>Local Folder</b> på inloggningsskärmen och sedan mappen med din musik. Se <a href="https://getjellynote.app/docs/servers/local-folder/">Spela musik från en mapp</a>.</p>
 </details>
 
 <details>

@@ -1,6 +1,6 @@
 <p align="center"><img src="../assets/icon.png" width="104" alt=""></p>
 <h1 align="center">Jellynote</h1>
-<p align="center">مشغّل موسيقى مجاني لخوادم Jellyfin وPlex على macOS وLinux وFreeBSD. يضع علامات على أقسام الأغنية في شريط التقدّم لتنتقل مباشرة إلى اللازمة أو الذروة.</p>
+<p align="center">مشغّل موسيقى مجاني لخوادم Jellyfin وPlex أو لمجلد على حاسوبك، على macOS وLinux وFreeBSD. يضع علامات على أقسام الأغنية في شريط التقدّم لتنتقل مباشرة إلى اللازمة أو الذروة.</p>
 
 <p align="center"><a href="https://getjellynote.app/">getjellynote.app</a> · <a href="#install">التثبيت</a> · <a href="https://getjellynote.app/docs/">التوثيق</a> · <a href="https://getjellynote.app/blog/">المدونة</a></p>
 
@@ -92,15 +92,20 @@ sudo pkg add ~/Downloads/Jellynote-FreeBSD-amd64.pkg
 jellynote
 ```
 
-## Jellyfin & Plex
+## Jellyfin أو Plex أو مجلد
 
 - [Jellyfin](https://getjellynote.app/docs/servers/jellyfin/) → عنوان الخادم ← اسم المستخدم وكلمة المرور → **Sign In**
 - [Plex](https://getjellynote.app/docs/servers/plex/) → **Sign in with Plex** → وافق في المتصفح ← الخادم ← الملف الشخصي
+- [Local Folder](https://getjellynote.app/docs/servers/local-folder/) → **Choose Folder…**
 
 ## هل سيعمل مع إعدادي؟
 
 <details>
 <summary>هل أحتاج إلى إضافة لـ Jellyfin أو Plex؟</summary><p>لا. يحلّل التطبيق المقطوعات دون أي إضافة.</p>
+</details>
+
+<details>
+<summary>هل يمكنني استخدامه من دون خادم؟</summary><p>نعم. اختر <b>Local Folder</b> في شاشة تسجيل الدخول، ثم المجلد الذي يحتوي على موسيقاك. راجع <a href="https://getjellynote.app/docs/servers/local-folder/">تشغيل الموسيقى من مجلد</a>.</p>
 </details>
 
 <details>

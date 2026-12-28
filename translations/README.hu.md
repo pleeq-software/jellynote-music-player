@@ -1,6 +1,6 @@
 <p align="center"><img src="../assets/icon.png" width="104" alt=""></p>
 <h1 align="center">Jellynote</h1>
-<p align="center">Ingyenes zenelejátszó Jellyfin- és Plex-szerverekhez, macOS-re, Linuxra és FreeBSD-re. Megjelöli a dalok részeit a lejátszási sávon, így egyből a refrénhez vagy a drophoz ugorhatsz.</p>
+<p align="center">Ingyenes zenelejátszó Jellyfinhez, Plexhez vagy a számítógéped egy mappájához, macOS-re, Linuxra és FreeBSD-re. Megjelöli a dalok részeit a lejátszási sávon, így egyből a refrénhez vagy a drophoz ugorhatsz.</p>
 
 <p align="center"><a href="https://getjellynote.app/">getjellynote.app</a> · <a href="#install">Telepítés</a> · <a href="https://getjellynote.app/docs/">Dokumentáció</a> · <a href="https://getjellynote.app/blog/">Blog</a></p>
 
@@ -92,15 +92,20 @@ sudo pkg add ~/Downloads/Jellynote-FreeBSD-amd64.pkg
 jellynote
 ```
 
-## Jellyfin & Plex
+## Jellyfin, Plex vagy egy mappa
 
 - [Jellyfin](https://getjellynote.app/docs/servers/jellyfin/) → Szerver címe → felhasználónév és jelszó → **Sign In**
 - [Plex](https://getjellynote.app/docs/servers/plex/) → **Sign in with Plex** → Engedélyezés a böngészőben → szerver → profil
+- [Local Folder](https://getjellynote.app/docs/servers/local-folder/) → **Choose Folder…**
 
 ## Működni fog nálam?
 
 <details>
 <summary>Kell Jellyfin- vagy Plex-plugin?</summary><p>Nem. Az alkalmazás plugin nélkül is elemzi a számokat.</p>
+</details>
+
+<details>
+<summary>Használhatom szerver nélkül?</summary><p>Igen. A bejelentkezési képernyőn válaszd a <b>Local Folder</b> lehetőséget, majd a zenéidet tartalmazó mappát. Lásd: <a href="https://getjellynote.app/docs/servers/local-folder/">Zenelejátszás mappából</a>.</p>
 </details>
 
 <details>
